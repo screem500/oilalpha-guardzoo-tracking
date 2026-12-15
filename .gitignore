@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+/dns_watch_log.csv
+watch.out
+.DS_Store
+# samples never enter the repository
+samples/
+*.apk
+*.dex
+# raw VirusTotal answers stay local (tools/vt_hunt.py output folders)
+vt_hunt_results/
+vt_files/
+vt_drops/
+# local release output
+dist/

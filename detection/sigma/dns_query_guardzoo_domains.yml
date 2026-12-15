@@ -1,0 +1,25 @@
+title: DNS Query for GuardZoo C2 Domain
+id: c25b0618-b340-5441-9e19-aa1bb20e17c4
+status: experimental
+description: 'Detects DNS resolution of the GuardZoo command-and-control hostnames published by Lookout in July 2024. Both hostnames still resolved to a YemenNet ADSL address on 11 December 2026.'
+references:
+    - https://www.lookout.com/threat-intelligence/guardzoo-houthi-android-surveillanceware
+    - https://github.com/screem500/guardzoo-early-evidence
+    - https://github.com/screem500/oilalpha-guardzoo-tracking
+author: Mijlad Al-Subaie (@Al7lhh223)
+date: 2026-12-11
+tags:
+    - attack.command-and-control
+    - attack.t1568
+    - detection.emerging-threats
+logsource:
+    category: dns
+detection:
+    selection:
+        query|endswith:
+            - 'wwwgoogl.zapto.org'
+            - 'somrasdc.ddns.net'
+    condition: selection
+falsepositives:
+    - Security researchers and threat intelligence tooling resolving the indicators
+level: critical

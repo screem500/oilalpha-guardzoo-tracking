@@ -1,0 +1,88 @@
+title: DNS Query for OilAlpha C2 or Phishing Domain
+id: 98a662c1-3922-5365-a5ce-7845a1c214b6
+status: experimental
+description: 'Detects DNS resolution of command-and-control or phishing domains attributed to OilAlpha (TAG-62) by Recorded Future in 2023 and 2024, and of hostnames this dataset links to OilAlpha servers of 2025 and 2026. The records were null-routed in October 2026, but they can be re-pointed while they exist.'
+references:
+    - https://www.recordedfuture.com/research/oilalpha-likely-pro-houthi-group-targeting-arabian-peninsula
+    - https://www.recordedfuture.com/research/oilalpha-spyware-used-to-target-humanitarian-aid-groups
+    - https://github.com/screem500/oilalpha-guardzoo-tracking
+author: Mijlad Al-Subaie (@Al7lhh223)
+date: 2026-12-11
+tags:
+    - attack.command-and-control
+    - attack.t1568
+    - detection.emerging-threats
+logsource:
+    category: dns
+detection:
+    selection:
+        query|endswith:
+            - 'hilan77112.ddns.net'
+            - '87524uyre.ddns.net'
+            - 'mylab123321hm.ddns.net'
+            - 'musicmatrix.access.ly'
+            - 'magtimego.servegame.com'
+            - '77112hilan.ddns.net'
+            - 'antahomaar2022.ddns.net'
+            - 'djhgurjhwdskh72532.ddns.me'
+            - 'ndf236fgh4367h.ddns.net'
+            - '6386hgdsjg8172.ddns.net'
+            - 'akjdaks54678sdas.ddns.net'
+            - '7687ytuyt78gfg.ddns.net'
+            - 'dhgrshghjrsg0092102.ddns.net'
+            - 'hsdg763276jgkjx.ddns.net'
+            - 'hm712175206zh.ddns.net'
+            - 'yemenofoneofline.ddns.net'
+            - '712175206totot.ddns.net'
+            - 'fackyouman123456789.ddns.net'
+            - '2020anekafkark2020.ddns.net'
+            - 'ncbyemen2008.ddns.net'
+            - 'you7788mtnq.ddns.net'
+            - 'saudigazette2022yemen.ddns.net'
+            - 'bobkkfoundationyemen2022.ddns.net'
+            - 'moonname2022.ddns.net'
+            - 'saaoff33993homhl.ddns.net'
+            - 'hsgdjh78632.mypsx.net'
+            - 'bobm1jgjahsg81.ddns.net'
+            - 'manyouhomaar21.ddns.net'
+            - 'hjsdg2368gskambv.ddns.net'
+            - 'gomnd2873yemnenrc.ddns.net'
+            - 'goman239.ddns.net'
+            - 'abas1.ddns.net'
+            - 'carversion.ddns.net'
+            - 'ho1hm2.ddns.net'
+            - 'ho2hm1.ddns.net'
+            - 'ksrversionhid.sytes.net'
+            - 'nrcversion.ddns.net'
+            - 'nrcversionhid.sytes.net'
+            - 'carversionhid.sytes.net'
+            - 'ksrversion.ddns.net'
+            - 'unsversion.ddns.net'
+            - 'unsversionhid.sytes.net'
+            - 'ufufw.dynns.com'
+            - 'midrmversion.ddns.net'
+            - 'golom.dynns.com'
+            - 'coldrmversion.ddns.net'
+            - 'reportss.serveftp.com'
+            - 'hotrmversion.ddns.net'
+            - 'sh1177.ddns.net'
+            - 'euseus.dynns.com'
+            - 'cqjtzqjtsrtjcqbv.dynns.com'
+            - 'tjqbsrtjcqjtzqjt.access.ly'
+            - 'ucucw.dynns.com'
+            - 'ytreview.sytes.net'
+            - 'sfagjrshxbvw.dynns.com'
+            - 'ijbugvrdxesz.dynns.com'
+            - 'ucucw.ddns.net'
+            - 'wineversion.pointto.us'
+            - 'dssdf2344332ddsdsfd.ddns.net'
+            - 'ho1ho2.noip.us'
+            - 'qjtuqjtqjtzqjtb.access.ly'
+            - 'qjtuqjtqjtzqjtb.dynns.com'
+            - 'fytgrsfwa.mlbfan.org'
+            - 'fytsrsfws.nhlfan.net'
+            - 'kssnew.online'
+    condition: selection
+falsepositives:
+    - Security researchers and threat intelligence tooling resolving the indicators
+level: high

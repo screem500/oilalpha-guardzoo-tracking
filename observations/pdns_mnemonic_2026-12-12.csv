@@ -1,0 +1,33 @@
+query,cluster,rrtype,answer,first_seen_utc,last_seen_utc,times_seen,result,answer_holder_at_time
+wwwgoogl.zapto.org,GuardZoo,A,134.35.5.212,2023-03-10 00:00:00,2023-03-10 00:00:00,1,record,Public Telecommunication Corporation (YemenNet)
+wwwgoogl.zapto.org,GuardZoo,A,134.35.14.112,2023-04-12 14:53:52,2023-04-12 14:53:52,1,record,Public Telecommunication Corporation (YemenNet)
+wwwgoogl.zapto.org,GuardZoo,A,134.35.11.60,2023-05-09 10:34:07,2023-05-09 10:34:07,1,record,Public Telecommunication Corporation (YemenNet)
+wwwgoogl.zapto.org,GuardZoo,A,134.35.0.29,2023-06-01 13:31:48,2023-06-01 13:31:48,1,record,Public Telecommunication Corporation (YemenNet)
+wwwgoogl.zapto.org,GuardZoo,A,134.35.5.242,2023-10-10 18:08:45,2023-10-10 18:08:45,1,record,Public Telecommunication Corporation (YemenNet)
+somrasdc.ddns.net,GuardZoo,A,134.35.10.76,2023-06-27 22:32:57,2023-06-27 22:32:57,1,record,Public Telecommunication Corporation (YemenNet)
+somrasdc.ddns.net,GuardZoo,A,134.35.5.242,2023-10-10 18:08:46,2023-10-10 18:09:44,2,record,Public Telecommunication Corporation (YemenNet)
+somrasdc.ddns.net,GuardZoo,A,134.35.13.224,2023-10-22 19:36:07,2023-10-22 19:36:07,1,record,Public Telecommunication Corporation (YemenNet)
+hilan77112.ddns.net,OilAlpha,A,91.109.186.8,2023-05-18 16:17:55,2023-05-18 16:17:55,1,record,"IPjetable (BGTN-BLOCK7, Dynamic IP Pool)"
+hilan77112.ddns.net,OilAlpha,A,91.109.176.5,2023-05-19 03:34:57,2023-05-19 03:34:57,1,record,"IPjetable (BGTN-BLOCK7, Dynamic IP Pool)"
+hilan77112.ddns.net,OilAlpha,A,134.35.8.23,2023-05-19 17:48:11,2023-05-20 00:48:04,2,record,Public Telecommunication Corporation (YemenNet)
+hilan77112.ddns.net,OilAlpha,A,141.255.145.195,2023-11-20 12:31:08,2023-11-20 12:31:08,1,record,"IPjetable (BGTN-BLOCK4, Dynamic IP Pool)"
+hilan77112.ddns.net,OilAlpha,A,141.255.144.199,2023-12-03 05:16:07,2023-12-03 05:16:07,1,record,"IPjetable (BGTN-BLOCK4, Dynamic IP Pool)"
+hilan77112.ddns.net,OilAlpha,A,141.255.144.207,2023-12-03 07:48:51,2023-12-03 07:48:51,1,record,"IPjetable (BGTN-BLOCK4, Dynamic IP Pool)"
+hilan77112.ddns.net,OilAlpha,A,141.255.145.58,2023-12-14 15:41:00,2023-12-14 15:41:00,1,record,"IPjetable (BGTN-BLOCK4, Dynamic IP Pool)"
+nrcversion.ddns.net,OilAlpha,A,142.93.238.243,2024-09-20 18:03:03,2024-09-20 18:03:03,2,record,"DigitalOcean, LLC"
+carversion.ddns.net,OilAlpha,A,142.93.238.243,2024-09-26 12:46:26,2024-09-26 12:46:26,1,record,"DigitalOcean, LLC"
+euseus.dynns.com,OilAlpha,A,142.93.238.243,2024-10-10 12:59:46,2024-10-10 12:59:46,1,record,"DigitalOcean, LLC"
+kssnew.online,OilAlpha,A,104.21.67.86,2023-01-22 17:13:01,2023-01-22 17:13:01,1,record,"Cloudflare, Inc. (CLOUDFLARENET, 104.16.0.0/12)"
+kssnew.online,OilAlpha,A,172.67.219.32,2023-01-22 17:13:01,2023-01-22 17:13:01,1,record,"Cloudflare, Inc. (CLOUDFLARENET, 172.64.0.0/13)"
+kssnew.online,OilAlpha,AAAA,2606:4700:3034::6815:4356,2023-01-22 17:13:01,2023-01-22 17:13:01,1,record,"Cloudflare, Inc. (CLOUDFLARENET, 2606:4700::/32)"
+kssnew.online,OilAlpha,AAAA,2606:4700:3034::ac43:db20,2023-01-22 17:13:01,2023-01-22 17:13:01,1,record,"Cloudflare, Inc. (CLOUDFLARENET, 2606:4700::/32)"
+kssnew.online,OilAlpha,A,145.14.156.148,2023-06-11 13:29:08,2024-01-28 09:28:43,12,record,Hostinger
+kssnew.online,OilAlpha,AAAA,2a02:4780:8:1025:0:a9c:25fc:2,2023-06-11 13:29:08,2024-01-28 09:28:43,10,record,"Hostinger (HOSTINGER-HOSTING, 2a02:4780:8::/48, NL)"
+www.kssnew.online,OilAlpha,CNAME,kssnew.online,2023-06-11 13:29:08,2023-10-09 12:02:49,8,record,
+ksrversion.ddns.net,OilAlpha,,,,,0,not found,
+ksrversionhid.sytes.net,OilAlpha,,,,,0,not found,
+unsversion.ddns.net,OilAlpha,,,,,0,not found,
+midrmversion.ddns.net,OilAlpha,,,,,0,not found,
+golom.dynns.com,OilAlpha,,,,,0,not found,
+reportss.serveftp.com,OilAlpha,,,,,0,not found,
+sh1177.ddns.net,OilAlpha,,,,,0,not found,

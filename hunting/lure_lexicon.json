@@ -1,0 +1,106 @@
+{
+  "name": "OilAlpha and GuardZoo lure lexicon",
+  "version": "1.0.0",
+  "date": "2026-12-15",
+  "author": "Mijlad Al-Subaie (@Al7lhh223)",
+  "license": "CC-BY-4.0",
+  "description": "Terms taken from published OilAlpha and GuardZoo lure file names, impersonated organisations and delivery wording. Used by tools/lure_score.py to rank messages, posts and file names for human review. A score is a reason to look, never a verdict.",
+  "normalization": "Diacritics and tatweel removed; alef forms to bare alef; alef maqsura to ya; ta marbuta to ha; hamza on waw or ya to waw or ya; Arabic-Indic digits to ASCII; Latin lower-cased; whitespace collapsed.",
+  "sources": {
+    "RF2023": "Recorded Future, OilAlpha, 2023-05-16 (lure file names and C2 hostnames)",
+    "RF2024": "Recorded Future, OilAlpha, 2024-07-09",
+    "FF2026": "FalconFeeds.io press release, 2026-09-29",
+    "GZEE": "guardzoo-early-evidence, Mijlad Al-Subaie",
+    "YW2026": "Yemen Window, 2026-05-10 (public warning about the KSrelief 'Inquiry' app)",
+    "ADEN2026": "Aden News, 2026-05-10 (same warning)",
+    "VT2026": "VirusTotal submission names of OilAlpha samples, read 2026-12-14",
+    "KOODOUS": "Koodous sample pages: app labels of the 2024-2026 samples",
+    "generic": "Common delivery wording, not taken from a specific sample"
+  },
+  "levels": {"low": 3, "medium": 5, "high": 8},
+  "max_hits_per_category": 2,
+  "categories": {
+    "impersonated_org": {
+      "weight": 3,
+      "description": "Organisations whose names OilAlpha used in app names, file names or C2 hostnames",
+      "terms": [
+        {"term": "مركز الملك سلمان", "source": "RF2024;FF2026;YW2026;ADEN2026"},
+        {"term": "ksrelief", "source": "RF2024;FF2026"},
+        {"term": "ksr", "source": "RF2023;RF2024;YW2026;VT2026", "whole_word": true},
+        {"term": "يونيسف", "source": "RF2023"},
+        {"term": "unicef", "source": "RF2023"},
+        {"term": "المجلس النرويجي", "source": "RF2023;RF2024"},
+        {"term": "nrc", "source": "RF2023;RF2024", "whole_word": true},
+        {"term": "الهلال الاحمر الاماراتي", "source": "RF2023"},
+        {"term": "كير", "source": "RF2024", "whole_word": true},
+        {"term": "care", "source": "RF2024", "whole_word": true},
+        {"term": "unjobs", "source": "RF2023"},
+        {"term": "مؤسسه الملك خالد", "source": "RF2023"},
+        {"term": "مسام", "source": "RF2023", "whole_word": true},
+        {"term": "البنك الاهلي", "source": "RF2023"},
+        {"term": "سعودي جازيت", "source": "RF2023"},
+        {"term": "saudi gazette", "source": "RF2023"}
+      ]
+    },
+    "aid_payment": {
+      "weight": 2,
+      "description": "Cash-aid and transfer wording from OilAlpha lure file names",
+      "terms": [
+        {"term": "المساعدات النقديه", "source": "RF2023;RF2024"},
+        {"term": "الحوالات النقديه", "source": "RF2023"},
+        {"term": "الحوالات الماليه", "source": "RF2023"},
+        {"term": "ارقام الحوالات", "source": "RF2023"},
+        {"term": "مساعدات ماليه", "source": "RF2023"},
+        {"term": "نقاط الاستلام", "source": "RF2023"},
+        {"term": "المستفيدين", "source": "RF2023"},
+        {"term": "النازحين", "source": "RF2023"},
+        {"term": "استعلام", "source": "RF2023;FF2026;YW2026;ADEN2026;VT2026"},
+        {"term": "احصائيات", "source": "RF2023"},
+        {"term": "تسهيل", "source": "KOODOUS", "whole_word": true}
+      ]
+    },
+    "official_programme": {
+      "weight": 2,
+      "description": "Plan and programme names used to sound official",
+      "terms": [
+        {"term": "خطه تنميه واعمار اليمن", "source": "RF2023"},
+        {"term": "الخطه العامه المقترحه", "source": "RF2023"},
+        {"term": "برنامج الدعم", "source": "RF2023"},
+        {"term": "صندوق التنميه والاستثمار", "source": "RF2023"},
+        {"term": "العمليات المشتركه", "source": "RF2023"},
+        {"term": "ksa-yemen", "source": "RF2023"},
+        {"term": "لشهر", "source": "RF2023", "whole_word": true}
+      ]
+    },
+    "delivery": {
+      "weight": 3,
+      "description": "An Android package or an instruction to install one",
+      "terms": [
+        {"term": ".apk", "source": "RF2023;RF2024;GZEE"},
+        {"term": "حمل التطبيق", "source": "generic"},
+        {"term": "تحميل التطبيق", "source": "generic"},
+        {"term": "ثبت التطبيق", "source": "generic"},
+        {"term": "تثبيت التطبيق", "source": "generic"},
+        {"term": "رابط التحميل", "source": "generic"},
+        {"term": "مصادر غير معروفه", "source": "generic"}
+      ]
+    },
+    "app_label": {
+      "weight": 3,
+      "description": "Names the installed app shows, from public warnings and sample pages",
+      "terms": [
+        {"term": "mincoinac", "source": "YW2026;ADEN2026", "whole_word": true},
+        {"term": "vnictr", "source": "KOODOUS", "whole_word": true}
+      ]
+    },
+    "guardzoo_mapping": {
+      "weight": 2,
+      "description": "Mapping-app lure seen in the January 2022 GuardZoo case",
+      "terms": [
+        {"term": "alpinequest", "source": "GZEE"},
+        {"term": "alpin quest", "source": "GZEE"},
+        {"term": "pro2022", "source": "GZEE"}
+      ]
+    }
+  }
+}

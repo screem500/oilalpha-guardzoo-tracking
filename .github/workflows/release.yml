@@ -1,0 +1,66 @@
+name: release
+
+# Push a tag such as v1.0.0 to publish a GitHub release. The workflow checks
+# that the tag matches the version in tools/data.py, rebuilds and validates
+# everything, then attaches a source archive and its SHA-256 to the release,
+# with the matching CHANGELOG section as the notes. When the Zenodo GitHub
+# integration is switched on, Zenodo archives the release and mints a DOI.
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pyyaml==6.0.2 yara-python==4.5.1
+
+      - name: Tag matches the dataset version
+        env:
+          EXPECTED_TAG: ${{ github.ref_name }}
+        run: |
+          python3 -c "import os, sys; sys.path.insert(0, 'tools'); import data; v = 'v' + data.META['version']; \
+          sys.exit(0 if v == os.environ['EXPECTED_TAG'] else 'tag ' + os.environ['EXPECTED_TAG'] + ' does not match ' + v)"
+
+      - name: Rebuild, validate and test
+        run: |
+          python3 tools/build.py --check
+          python3 tools/validate.py
+          python3 -m unittest discover -s tests
+          python3 -c "import yara; yara.compile(filepath='detection/yara/oilalpha_guardzoo.yar')"
+
+      - name: Archive and notes
+        run: |
+          name="oilalpha-guardzoo-tracking-${GITHUB_REF_NAME}"
+          mkdir -p dist
+          git archive --format=zip --prefix="${name}/" -o "dist/${name}.zip" HEAD
+          (cd dist && sha256sum "${name}.zip" > SHA256SUMS.txt)
+          python3 - <<'EOF'
+          import os, re
+          version = os.environ["GITHUB_REF_NAME"].lstrip("v")
+          text = open("CHANGELOG.md", encoding="utf-8").read()
+          m = re.search(rf"^## {re.escape(version)} .*?$(.*?)(?=^## |\Z)", text, re.M | re.S)
+          body = m.group(1).strip() if m else "See CHANGELOG.md."
+          body += "\n\nArabic README: README.ar.md · Report: docs/report.en.md, docs/report.ar.md"
+          open("dist/notes.md", "w", encoding="utf-8").write(body + "\n")
+          EOF
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" \
+            "dist/oilalpha-guardzoo-tracking-${GITHUB_REF_NAME}.zip" dist/SHA256SUMS.txt \
+            --title "${GITHUB_REF_NAME}" --notes-file dist/notes.md

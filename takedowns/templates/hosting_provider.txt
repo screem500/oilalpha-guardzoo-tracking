@@ -1,0 +1,30 @@
+Subject: Abuse report: server <IP> used as <MALWARE> command-and-control
+
+Hello <PROVIDER> Abuse Team,
+
+I am an independent security researcher. I am reporting a server on your
+network that acts as a command-and-control (C2) server for <MALWARE>,
+<one-line description of the malware and its victims>.
+
+Server
+IP address: <IP>
+Netblock: <netblock> (<netname>, per <RIR> RDAP)
+Hostnames pointing to it: <hostnames, with resolution time in UTC>
+
+Evidence
+- <public report title, publisher, date, URL>
+- <own analysis: sample hash, configuration extract, or repository link>
+No connection was made to the server; the evidence above is passive.
+
+Requested action
+1. Suspend the server or the customer account under your acceptable-use policy.
+2. Preserve account and payment records in case law enforcement requests them.
+3. Review other servers held by the same customer.
+
+I would be grateful if you could confirm receipt and let me know once action
+is taken.
+
+Thank you,
+<name>
+<title>
+<contact>

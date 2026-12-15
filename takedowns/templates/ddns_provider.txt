@@ -1,0 +1,34 @@
+Subject: Abuse report: <N> <PROVIDER> hostnames used as <MALWARE> command-and-control
+
+Hello <PROVIDER> Abuse Team,
+
+I am an independent security researcher. I am reporting <N> hostnames on your
+dynamic-DNS service that serve as command-and-control (C2) servers for
+<MALWARE>, <one-line description of the malware and its victims>.
+
+Hostnames
+<hostname 1>
+<hostname 2>
+
+Current status
+Checked through <resolver> on <date> at <time 1> and <time 2> UTC. The
+hostnames resolve to <address> (TTL <ttl>), registered to <RDAP holder>.
+No connection was made to the address itself.
+
+Evidence
+- <public report title, publisher, date, URL>
+- <own analysis: sample hash and what it shows, or repository link>
+
+Requested action
+1. Disable the hostnames.
+2. Preserve the account, registration and update-client logs, including the
+   history of update IP addresses, in case law enforcement requests them.
+3. Review any other hostnames held by the same account or accounts.
+
+I would be grateful if you could confirm receipt and let me know once action
+is taken.
+
+Thank you,
+<name>
+<title>
+<contact>

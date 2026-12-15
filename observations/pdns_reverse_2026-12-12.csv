@@ -1,0 +1,14 @@
+address,cluster,records,finding
+142.93.238.243,OilAlpha,15,"3 OilAlpha hostnames, 2024-09-20 to 2024-10-10; 12 unrelated names 2019-2024, other tenants of the same DigitalOcean address"
+206.189.98.34,OilAlpha,4,No OilAlpha hostname; 4 unrelated names 2019-2022
+134.122.75.238,OilAlpha,3,No OilAlpha hostname; 3 unrelated names 2020-2022
+145.14.156.148,OilAlpha,158,Shared web hosting; 158 names; kssnew.online among them (forward lookup)
+134.35.5.242,GuardZoo,2,Only the two GuardZoo hostnames
+134.35.5.212,GuardZoo,1,Only wwwgoogl.zapto.org
+134.35.14.112,GuardZoo,1,Only wwwgoogl.zapto.org
+134.35.11.60,GuardZoo,1,Only wwwgoogl.zapto.org
+134.35.0.29,GuardZoo,1,Only wwwgoogl.zapto.org
+134.35.10.76,GuardZoo,1,Only somrasdc.ddns.net
+134.35.13.224,GuardZoo,1,Only somrasdc.ddns.net
+134.35.9.243,GuardZoo,1,No GuardZoo hostname; one unrelated consumer device name on 2024-04-08 (dynamic pool reuse)
+78.137.67.222,GuardZoo,0,No record

@@ -1,0 +1,76 @@
+{
+  "title": "OilAlpha and GuardZoo: Houthi-aligned Android espionage infrastructure, 2022–2026",
+  "upload_type": "dataset",
+  "description": "<p>Passive infrastructure review of the OilAlpha (TAG-62) and GuardZoo Android espionage clusters, with observations of 11 to 14 December 2026.</p><p>Both GuardZoo C2 hostnames published by Lookout in July 2024 still resolved to a YemenNet ADSL address until this research reported them; No-IP suspended the account 12.2 hours after the report. The 51 domains publicly attributed to OilAlpha were null-routed or removed. Passive DNS history shows an OilAlpha DigitalOcean server absent from the cited public reports, used from 2024 to 2025, and commercial VPN exits behind its dynamic-DNS updates.</p><p>The dataset also follows OilAlpha after its last public report, from VirusTotal: six previously unreported SpyNote/SpyMax builds, among them the KSrelief 'Inquiry' app of the May 2026 warnings, their C2 servers on DigitalOcean, 14 new hostnames, the null-routing of October 2026, and a guide to checking a phone.</p><p>Contents: DNS observations and zone controls, RDAP and RIPE Database history, passive DNS records, 208 indicators, Suricata, Sigma and YARA rules, a STIX 2.1 bundle, an MVT indicator file, a MISP event, an ATT&amp;CK for Mobile layer, triage and hunting tools, provider-confirmed takedown evidence, and a technical report in English and Arabic. Data and documents CC BY 4.0; code MIT.</p>",
+  "creators": [
+    {
+      "name": "Al-Subaie, Mijlad",
+      "affiliation": "Independent security researcher"
+    }
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-15",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "threat intelligence",
+    "OilAlpha",
+    "TAG-62",
+    "GuardZoo",
+    "SpyNote",
+    "SpyMax",
+    "Android",
+    "Yemen",
+    "KSrelief",
+    "dynamic DNS",
+    "passive DNS",
+    "VirusTotal",
+    "STIX",
+    "MISP",
+    "MVT"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.recordedfuture.com/research/oilalpha-likely-pro-houthi-group-targeting-arabian-peninsula",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.recordedfuture.com/research/oilalpha-spyware-used-to-target-humanitarian-aid-groups",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.lookout.com/threat-intelligence/guardzoo-houthi-android-surveillanceware",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.einpresswire.com/article/946063591/falconfeeds-io-confirms-pro-houthi-espionage-group-oilalpha-is-active-in-2026",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.yemen-window.com/news/219668",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://adennews.net/174761",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/screem500/guardzoo-early-evidence",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/screem500/oilalpha-guardzoo-tracking",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Author on X: @Al7lhh223. TLP:CLEAR."
+}

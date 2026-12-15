@@ -1,0 +1,6 @@
+hostname,cluster,status_2026_12_11,answer_2026_12_11,ttl_2026_12_11,status_2026_12_12,answer_2026_12_12,ttl_2026_12_12,observed_utc,resolver,note
+wwwgoogl.zapto.org,GuardZoo,RESOLVING,78.137.67.222,60,NULL_ROUTED,0.0.0.0,360,2026-12-12 01:51 UTC,Google Public DNS (dns.google JSON API),"unique random_padding value per query, no cached copy"
+somrasdc.ddns.net,GuardZoo,RESOLVING,78.137.67.222,60,NULL_ROUTED,0.0.0.0,360,2026-12-12 01:51 UTC,Google Public DNS (dns.google JSON API),"unique random_padding value per query, no cached copy"
+ksrversion.ddns.net,OilAlpha,NULL_ROUTED,0.0.0.0,360,NULL_ROUTED,0.0.0.0,360,2026-12-12 01:51 UTC,Google Public DNS (dns.google JSON API),"unique random_padding value per query, no cached copy"
+hilan77112.ddns.net,OilAlpha,NULL_ROUTED,0.0.0.0,360,NULL_ROUTED,0.0.0.0,360,2026-12-12 01:51 UTC,Google Public DNS (dns.google JSON API),"unique random_padding value per query, no cached copy"
+golom.dynns.com,OilAlpha,NULL_ROUTED,0.0.0.0,360,NULL_ROUTED,0.0.0.0,360,2026-12-12 01:51 UTC,Google Public DNS (dns.google JSON API),"unique random_padding value per query, no cached copy"

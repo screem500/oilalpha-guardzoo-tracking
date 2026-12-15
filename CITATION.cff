@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "OilAlpha and GuardZoo: Houthi-aligned Android espionage infrastructure, 2022–2026"
+version: 1.0.0
+date-released: 2026-12-15
+authors:
+  - family-names: Al-Subaie
+    given-names: Mijlad
+    alias: Al7lhh223
+    website: "https://x.com/Al7lhh223"
+    country: SA
+license: CC-BY-4.0
+repository-code: "https://github.com/screem500/oilalpha-guardzoo-tracking"
+url: "https://github.com/screem500/oilalpha-guardzoo-tracking"
+abstract: >-
+  Passive infrastructure review of the OilAlpha (TAG-62) and GuardZoo Android
+  espionage clusters, 11 to 14 December 2026. Both GuardZoo C2 hostnames
+  published by Lookout in July 2024 still resolved to a YemenNet ADSL address
+  until this research reported them and No-IP suspended the account, while the
+  51 domains publicly attributed to OilAlpha were null-routed or removed.
+  Passive DNS history shows an OilAlpha DigitalOcean server absent from the cited public reports and VPN
+  exit addresses behind its dynamic-DNS updates. VirusTotal shows OilAlpha's
+  2024-2026 activity: six previously unreported builds, among them the KSrelief
+  "Inquiry" app of May 2026, their DigitalOcean servers, 14 new hostnames and
+  the null-routing of October 2026. The dataset includes DNS observations, zone controls,
+  RDAP and RIPE Database history, passive DNS records, 208 indicators,
+  Suricata, Sigma and YARA rules, a STIX 2.1 bundle, an MVT indicator file, a
+  MISP event, an ATT&CK for Mobile layer, triage and hunting tools and a
+  technical report in English and Arabic.
+keywords:
+  - threat intelligence
+  - OilAlpha
+  - TAG-62
+  - GuardZoo
+  - SpyNote
+  - SpyMax
+  - Android
+  - Yemen
+  - dynamic DNS
+  - STIX
+  - MISP
+  - passive DNS
+  - MVT
+references:
+  - type: report
+    title: "OilAlpha: A Likely Pro-Houthi Group Targeting Entities Across the Arabian Peninsula"
+    authors:
+      - name: "Recorded Future Insikt Group"
+    year: 2023
+    url: "https://www.recordedfuture.com/research/oilalpha-likely-pro-houthi-group-targeting-arabian-peninsula"
+  - type: report
+    title: "OilAlpha Malicious Applications Target Humanitarian Aid Groups Operating in Yemen"
+    authors:
+      - name: "Recorded Future Insikt Group"
+    year: 2024
+    url: "https://www.recordedfuture.com/research/oilalpha-spyware-used-to-target-humanitarian-aid-groups"
+  - type: report
+    title: "Lookout Discovers Houthi Surveillanceware Targeting Middle Eastern Militaries"
+    authors:
+      - name: "Lookout Threat Lab"
+    year: 2024
+    url: "https://www.lookout.com/threat-intelligence/guardzoo-houthi-android-surveillanceware"
+  - type: dataset
+    title: "GuardZoo Early Evidence"
+    authors:
+      - family-names: Al-Subaie
+        given-names: Mijlad
+    year: 2026
+    url: "https://github.com/screem500/guardzoo-early-evidence"

@@ -1,0 +1,4 @@
+ip,cluster,result,note
+8.8.8.8,control,"ports 53, 443",Control query: the service answered normally
+78.137.67.222,GuardZoo,no data,No open port seen in recent Shodan scans; a residential address may block or rotate
+142.93.238.243,OilAlpha,no data,"2024 address; the current tenant is unknown, so the result says nothing about OilAlpha"

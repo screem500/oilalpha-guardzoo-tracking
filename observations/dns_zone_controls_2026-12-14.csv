@@ -1,0 +1,6 @@
+zone,control_query,result,soa_primary,soa_hostmaster,observed_utc
+pointto.us,qz7k4w9x2m8v-control-test.pointto.us,NOERROR (empty answer),nf1.no-ip.com,hostmaster.no-ip.com,2026-12-14 20:01-20:04 UTC
+gotdns.ch,qz7k4w9x2m8v-control-test.gotdns.ch,NOERROR (empty answer),nf1.no-ip.com,hostmaster.no-ip.com,2026-12-14 20:01-20:04 UTC
+noip.us,qz7k4w9x2m8v-control-test.noip.us,NOERROR (empty answer),nf1.no-ip.com,hostmaster.no-ip.com,2026-12-14 20:01-20:04 UTC
+mlbfan.org,qz7k4w9x2m8v-control-test.mlbfan.org,NOERROR (empty answer),nf1.no-ip.com,hostmaster.no-ip.com,2026-12-14 20:01-20:04 UTC
+nhlfan.net,qz7k4w9x2m8v-control-test.nhlfan.net,NOERROR (empty answer),nf1.no-ip.com,hostmaster.no-ip.com,2026-12-14 20:01-20:04 UTC

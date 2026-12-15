@@ -1,0 +1,28 @@
+technique_id,technique,cluster,evidence,sources,legacy_id_in_source
+T1660,Phishing,both,WhatsApp lures impersonating aid organisations (OilAlpha) and military or utility apps (GuardZoo),"Recorded Future Insikt Group, 2023-05-16; Recorded Future Insikt Group, 2024-07-09; FalconFeeds.io, 2026-09-29; Lookout Threat Lab, 2024-07-09","T1566 (enterprise, RF 2023)"
+T1655.001,Masquerading: Match Legitimate Name or Location,both,"Apps named after UNICEF, NRC, KSrelief and others; GuardZoo military-themed apps and a trojanized AlpineQuest","Recorded Future Insikt Group, 2023-05-16; Recorded Future Insikt Group, 2024-07-09; Lookout Threat Lab, 2024-07-09; Mijlad Al-Subaie, 2026-06-26",
+T1624.001,Event Triggered Execution: Broadcast Receivers,OilAlpha,Listed by Recorded Future,"Recorded Future Insikt Group, 2023-05-16",T1402
+T1636.004,Protected User Data: SMS Messages,OilAlpha,SMS collection and exfiltration,"Recorded Future Insikt Group, 2023-05-16; FalconFeeds.io, 2026-09-29",T1412
+T1636.002,Protected User Data: Call Log,OilAlpha,Call log access,"Recorded Future Insikt Group, 2023-05-16",T1433
+T1430,Location Tracking,both,"GPS tracking, background location permission in the 2026 builds (OilAlpha); device location upload (GuardZoo)","Recorded Future Insikt Group, 2023-05-16; FalconFeeds.io, 2026-09-29; VirusTotal, 2026-12-14; Lookout Threat Lab, 2024-07-09",
+T1420,File and Directory Discovery,both,File discovery (OilAlpha); metadata of all files on the device (GuardZoo),"Recorded Future Insikt Group, 2023-05-16; Lookout Threat Lab, 2024-07-09",
+T1421,System Network Connections Discovery,OilAlpha,Listed by Recorded Future,"Recorded Future Insikt Group, 2023-05-16",
+T1422,System Network Configuration Discovery,both,Network configuration (OilAlpha); carrier and Wi-Fi configuration (GuardZoo),"Recorded Future Insikt Group, 2023-05-16; Lookout Threat Lab, 2024-07-09",
+T1426,System Information Discovery,GuardZoo,Device model,"Lookout Threat Lab, 2024-07-09",
+T1429,Audio Capture,OilAlpha,Microphone access; RECORD_AUDIO in the 2026 builds; audio recording in the May 2026 warnings,"Recorded Future Insikt Group, 2023-05-16; FalconFeeds.io, 2026-09-29; VirusTotal, 2026-12-14; Yemen Window (نافذة اليمن), 2026-05-10",
+T1512,Video Capture,OilAlpha,Camera access,"FalconFeeds.io, 2026-09-29",
+T1616,Call Control,OilAlpha,Call interception,"FalconFeeds.io, 2026-09-29",
+T1533,Data from Local System,GuardZoo,"Photos, documents and KMZ, WPT, RTE, TRK mapping files","Lookout Threat Lab, 2024-07-09",
+T1407,Download New Code at Runtime,both,"Staged code loading in 2026 builds (OilAlpha); DEX download from C2 (GuardZoo, deprecated April 2023)","FalconFeeds.io, 2026-09-29; Lookout Threat Lab, 2024-07-09",
+T1633,Virtualization/Sandbox Evasion,OilAlpha,Anti-analysis checks in 2026 builds; separate emulator and real-device activities in the 12.48 MB build,"FalconFeeds.io, 2026-09-29; VirusTotal, 2026-12-14",
+T1637,Dynamic Resolution,OilAlpha,Reported for the 2026 activity in public summaries of the FalconFeeds report,"FalconFeeds.io, 2026-09-29",
+T1437.001,Application Layer Protocol: Web Protocols,GuardZoo,HTTPS to an ASP.NET C2 with a self-signed certificate,"Lookout Threat Lab, 2024-07-09",
+T1521,Encrypted Channel,OilAlpha,Listed by Recorded Future,"Recorded Future Insikt Group, 2023-05-16",T1573 (enterprise)
+T1544,Ingress Tool Transfer,OilAlpha,Listed by Recorded Future,"Recorded Future Insikt Group, 2023-05-16",T1105 (enterprise)
+T1646,Exfiltration Over C2 Channel,GuardZoo,Collected files uploaded to the C2,"Lookout Threat Lab, 2024-07-09",
+T1628.001,Hide Artifacts: Suppress Application Icon,OilAlpha,"Launcher activity declared with category INFO, so no icon appears (2026 builds); the May 2026 warnings say the icon disappears","VirusTotal, 2026-12-14; Yemen Window (نافذة اليمن), 2026-05-10",
+T1453,Abuse Accessibility Features,OilAlpha,Accessibility service declared in the KSrelief 'Inquiry' build,"VirusTotal, 2026-12-14",
+T1418,Software Discovery,OilAlpha,QUERY_ALL_PACKAGES in the 2026 build; the May 2026 warnings report the app list being sent,"VirusTotal, 2026-12-14; Aden News (عدن نيوز), 2026-05-10",
+T1406,Obfuscated Files or Information,OilAlpha,"Obfuscated, reflection-loaded code in every new build (VirusTotal tags)","VirusTotal, 2026-12-14",
+T1447,Delete Device Data (deprecated),OilAlpha,"Listed by Recorded Future in 2023; deprecated in ATT&CK for Mobile, not remapped","Recorded Future Insikt Group, 2023-05-16",T1447
+T1114,Email Collection (enterprise),OilAlpha,"Listed by Recorded Future in 2023; enterprise technique, outside the mobile layer","Recorded Future Insikt Group, 2023-05-16",T1114

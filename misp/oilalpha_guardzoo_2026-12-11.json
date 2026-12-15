@@ -1,0 +1,2204 @@
+{
+  "Event": {
+    "uuid": "3a8954b7-09ed-5755-b61f-00e82ed14daa",
+    "info": "OilAlpha and GuardZoo: Houthi-aligned Android espionage infrastructure, 2022–2026",
+    "date": "2026-12-11",
+    "threat_level_id": "2",
+    "analysis": "2",
+    "distribution": "3",
+    "published": false,
+    "timestamp": "1797315378",
+    "Tag": [
+      {
+        "name": "tlp:clear"
+      },
+      {
+        "name": "type:OSINT"
+      },
+      {
+        "name": "malware:SpyNote"
+      },
+      {
+        "name": "malware:GuardZoo"
+      },
+      {
+        "name": "actor:OilAlpha"
+      },
+      {
+        "name": "country:YE"
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "7f14250d-a461-5415-b00d-441d2c3ec878",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "hilan77112.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "93aa9e3e-92ea-5aea-b9c3-2a6187931541",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "87524uyre.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "bacff811-884d-5636-9666-a53dfd03ee8a",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "mylab123321hm.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "6fb5b327-59f2-5ad5-8b6f-5037fd938f4c",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "musicmatrix.access.ly",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "2ac1e210-372e-5dc1-8f23-c6b23bc2e009",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "magtimego.servegame.com",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "274a6fb6-5284-5a70-9682-a384b0424815",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "77112hilan.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "072b2b13-1437-5426-adc3-6920fc17d240",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "antahomaar2022.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "34c83a12-74fd-5d0b-8898-495ab5584238",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "djhgurjhwdskh72532.ddns.me",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "cfc3c2b5-f80c-597b-b9c8-fcaef327098a",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ndf236fgh4367h.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "5b09c136-fa8c-5d86-a7ec-b825db08e2aa",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "6386hgdsjg8172.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "a88d40c1-5ee3-5d42-824e-678b31dcfe88",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "akjdaks54678sdas.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "fc62cab3-8c95-5dea-b6ac-d22a3e7d842f",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "7687ytuyt78gfg.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "55e7deaa-0638-52dd-ab3e-5bbdc23c0d0c",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "dhgrshghjrsg0092102.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "f0fbb267-0e53-5e29-909e-ae530509d005",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "hsdg763276jgkjx.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "cd57ac65-1bae-5ebf-9a41-13bbb97c4d44",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "hm712175206zh.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "d2ca432e-d5ae-5ee1-964b-b0d0dc2af296",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "yemenofoneofline.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "d856f889-7e21-5959-8f5d-90b81c14de8b",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "712175206totot.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "2a254de3-eb5f-5006-887a-370434c4f0a4",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "fackyouman123456789.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "11f96722-3c80-5cd7-a056-38ceefe47b0f",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "2020anekafkark2020.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "14dfcb89-0c3a-563e-917d-c97b878e4e76",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ncbyemen2008.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "4b250f5f-ab73-52f7-bab1-98e7de8fdf62",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "you7788mtnq.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NO_RECORD"
+      },
+      {
+        "uuid": "f3fb4b18-c5d7-54ae-9241-d43597135177",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "saudigazette2022yemen.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "178d7ba2-2284-5201-aa0d-ea9a4a4bb757",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "bobkkfoundationyemen2022.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NO_RECORD"
+      },
+      {
+        "uuid": "7f5acc6a-4e76-5190-acf7-faeeac0947e9",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "moonname2022.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "12ee41a6-ec99-52a6-8b38-bed33f5e2a2f",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "saaoff33993homhl.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NO_RECORD"
+      },
+      {
+        "uuid": "9d1fae28-d805-50b5-b25c-6d82e6fd4efb",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "hsgdjh78632.mypsx.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "6431c2c5-d0e4-554f-9e13-a6e218d226e1",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "bobm1jgjahsg81.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "aa146f6a-11b4-5c16-8153-417f4d316375",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "manyouhomaar21.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "3e5a0d25-cabd-59d4-9e2a-b042fb97fed0",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "hjsdg2368gskambv.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "6f50812e-7a6b-5ebb-bf5f-b31d05eb96c9",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "gomnd2873yemnenrc.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "c062304a-86c1-58ce-b637-2e745bb78188",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "goman239.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "7bc370ee-1040-54e0-b351-8b90bec1a26d",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "abas1.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2023-05-16); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "23595e83-d663-56e8-b99e-9a084a70e2bd",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "carversion.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "3cddc366-1ee9-5189-a468-0a86afc49ef7",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ho1hm2.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "3c6d9c5a-f5a4-55d2-93af-88953c683e5c",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ho2hm1.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "e3b0f473-0def-58be-837d-7ccbefc7e7ed",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ksrversionhid.sytes.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "a70cbed5-dd8b-57e8-9156-0d1b9a03db8c",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "nrcversion.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "04bcfe89-4197-548b-ba4a-6758cbcd463f",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "nrcversionhid.sytes.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "bfe24dcd-e898-5c73-8e83-878a8513b3a3",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "carversionhid.sytes.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "3e64ab9c-9237-50f9-a592-64c048712d92",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ksrversion.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "bbe179c6-6e9b-5a12-a510-55d32454081c",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "unsversion.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "aa058268-94bb-5121-a7a7-0417846bca34",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "unsversionhid.sytes.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "2d9c1901-621b-5cee-a8bf-58bdd6e23d95",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ufufw.dynns.com",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "bda6cc08-d346-519c-9600-7a7e070ef9c4",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "midrmversion.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "0a9ca99c-f990-55c5-8463-aa3fb32b8fd0",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "golom.dynns.com",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "b2fa4144-614c-51de-9fb1-60eea0c1517f",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "coldrmversion.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "732fe715-e6cb-59b0-8e1e-6e74c2d2fb0c",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "reportss.serveftp.com",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "8d2a53c7-2b6c-54e4-8db7-1695a2d0b38e",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "hotrmversion.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "f000d420-be27-5542-b2c8-030dd6c81815",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "sh1177.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "02ce619e-82de-5d85-a182-b1331c28dc8b",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "euseus.dynns.com",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2 (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "984344d4-9105-5bed-873b-909f819cba87",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "kssnew.online",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha phishing (Recorded Future Insikt Group, 2024-07-09); status 2026-12-11: NXDOMAIN"
+      },
+      {
+        "uuid": "b9396ce3-ab2e-570e-af1c-f4e6644c3c15",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "wwwgoogl.zapto.org",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo C2 (Lookout Threat Lab, 2024-07-09); status 2026-12-11: RESOLVING -> 78.137.67.222; suspended by No-IP 2026-12-11 (ticket 1079991), 0.0.0.0 on 2026-12-12"
+      },
+      {
+        "uuid": "25fea9a3-c8fe-5153-98f4-609fc4dfa4b4",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "somrasdc.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo C2 (Lookout Threat Lab, 2024-07-09); status 2026-12-11: RESOLVING -> 78.137.67.222; suspended by No-IP 2026-12-11 (ticket 1079991), 0.0.0.0 on 2026-12-12"
+      },
+      {
+        "uuid": "d9fdfcdf-e3c1-55dc-9bfc-59843373f859",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.217.64",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2022-2023); Public Telecommunication Corporation (YemenNet); Recorded Future Insikt Group, 2023-05-16"
+      },
+      {
+        "uuid": "dc5b58f0-13eb-585d-aedc-67b71b335aa3",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.1.116",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2022-2023); Public Telecommunication Corporation (YemenNet); Recorded Future Insikt Group, 2023-05-16"
+      },
+      {
+        "uuid": "15415512-a375-54d6-a2e8-36b12e148608",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.2.7",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2022-2023); Public Telecommunication Corporation (YemenNet); Recorded Future Insikt Group, 2023-05-16"
+      },
+      {
+        "uuid": "7192294e-2e74-574f-b6ce-bec3654bc16b",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.11.130",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2022-2023); Public Telecommunication Corporation (YemenNet); Recorded Future Insikt Group, 2023-05-16"
+      },
+      {
+        "uuid": "6b85b88f-7711-5c60-931b-5557c5e00c78",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "109.200.165.170",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2022-2023); Public Telecommunication Corporation (YemenNet); Recorded Future Insikt Group, 2023-05-16"
+      },
+      {
+        "uuid": "32d83006-31e5-5def-8b1a-0ad8d35b12a5",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.11.141",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2022-2023); Public Telecommunication Corporation (YemenNet); Recorded Future Insikt Group, 2023-05-16"
+      },
+      {
+        "uuid": "da0b65da-06fd-5101-96f7-cc63289dfb8f",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.0.119",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2022-2023); Public Telecommunication Corporation (YemenNet); Recorded Future Insikt Group, 2023-05-16"
+      },
+      {
+        "uuid": "20dcc2d3-1bb1-5157-8f92-dbfc29be1194",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.15.220",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2022-2023); Public Telecommunication Corporation (YemenNet); Recorded Future Insikt Group, 2023-05-16"
+      },
+      {
+        "uuid": "ed2a7114-0de2-5024-8d38-d3420442b152",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.130.126",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2022-2023); Public Telecommunication Corporation (YemenNet); Recorded Future Insikt Group, 2023-05-16"
+      },
+      {
+        "uuid": "7b3b93c8-8a82-5173-8e63-5d786eb7b548",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.11.92",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2022-2023); Public Telecommunication Corporation (YemenNet); Recorded Future Insikt Group, 2023-05-16"
+      },
+      {
+        "uuid": "fa0c9094-8ce4-565e-932b-966387a15cd8",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.10.61",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2022-2023); Public Telecommunication Corporation (YemenNet); Recorded Future Insikt Group, 2023-05-16"
+      },
+      {
+        "uuid": "e070645f-d685-536d-bb6f-b741dea01d23",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.2.3",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2022-2023); Public Telecommunication Corporation (YemenNet); Recorded Future Insikt Group, 2023-05-16"
+      },
+      {
+        "uuid": "0ddfd52e-633d-56a9-b734-d7413b3d9bf4",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.10.166",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2022-2023); Public Telecommunication Corporation (YemenNet); Recorded Future Insikt Group, 2023-05-16"
+      },
+      {
+        "uuid": "7121c03c-b831-5c30-98ae-ad58696cc9a7",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "206.189.98.34",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2024); DigitalOcean, LLC; Recorded Future Insikt Group, 2024-07-09"
+      },
+      {
+        "uuid": "d81242d1-0868-592c-890b-b4fe2f49816a",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "176.123.21.4",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2024); Public Telecommunication Corporation (YemenNet); Recorded Future Insikt Group, 2024-07-09"
+      },
+      {
+        "uuid": "200cce90-fd3d-568e-b947-285de01c14ae",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "145.14.156.148",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha phishing_host_historical (2024); Hostinger; Recorded Future Insikt Group, 2024-07-09"
+      },
+      {
+        "uuid": "8d26994a-8823-5d5b-ba64-ddedb0050214",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "141.255.144.8",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha vpn_exit_historical (2024); IPjetable (BGTN-BLOCK4, Dynamic IP Pool); Recorded Future Insikt Group, 2024-07-09"
+      },
+      {
+        "uuid": "8d0d1aff-ef40-54f3-ae2b-edc59f49dac6",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.122.75.238",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2024); DigitalOcean, LLC; Recorded Future Insikt Group, 2024-07-09"
+      },
+      {
+        "uuid": "efa36e4b-4eab-5529-b69c-98bb06c49f4a",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "141.255.145.221",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha vpn_exit_historical (2024); IPjetable (BGTN-BLOCK4, Dynamic IP Pool); Recorded Future Insikt Group, 2024-07-09"
+      },
+      {
+        "uuid": "3b32bad2-7486-562e-b9dc-85f69c167c42",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "91.109.186.8",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha vpn_exit_historical (2023-05-18); IPjetable (BGTN-BLOCK7, Dynamic IP Pool); mnemonic passive DNS, 2026-12-12"
+      },
+      {
+        "uuid": "56670388-5933-5f16-a89c-3a25ab2d7c7f",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "91.109.176.5",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha vpn_exit_historical (2023-05-19); IPjetable (BGTN-BLOCK7, Dynamic IP Pool); mnemonic passive DNS, 2026-12-12"
+      },
+      {
+        "uuid": "129a4503-3bbd-5379-a786-a386110fae47",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.8.23",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2023-05-19); Public Telecommunication Corporation (YemenNet); mnemonic passive DNS, 2026-12-12"
+      },
+      {
+        "uuid": "cd876bdd-417f-5734-97d8-cab780a3d4e3",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "141.255.145.195",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha vpn_exit_historical (2023-11-20); IPjetable (BGTN-BLOCK4, Dynamic IP Pool); mnemonic passive DNS, 2026-12-12"
+      },
+      {
+        "uuid": "ebbf93bb-a202-57cc-a96f-7e9291eba99d",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "141.255.144.199",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha vpn_exit_historical (2023-12-03); IPjetable (BGTN-BLOCK4, Dynamic IP Pool); mnemonic passive DNS, 2026-12-12"
+      },
+      {
+        "uuid": "590147c3-1cb9-53f2-bcd2-e1c6529a0906",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "141.255.144.207",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha vpn_exit_historical (2023-12-03); IPjetable (BGTN-BLOCK4, Dynamic IP Pool); mnemonic passive DNS, 2026-12-12"
+      },
+      {
+        "uuid": "f9a3300a-d19f-5b06-92a8-009209f6ffda",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "141.255.145.58",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha vpn_exit_historical (2023-12-14); IPjetable (BGTN-BLOCK4, Dynamic IP Pool); mnemonic passive DNS, 2026-12-12"
+      },
+      {
+        "uuid": "7522a240-0c81-5f0b-a793-04d212c08502",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "142.93.238.243",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2024-04-24 to 2025-06-03); DigitalOcean, LLC; mnemonic passive DNS, 2026-12-12"
+      },
+      {
+        "uuid": "8dffe464-3d6d-5b22-ba7e-4bf3d1ed82a3",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "161.35.64.174",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2025-04-23 to 2025-06-01); DigitalOcean, LLC; VirusTotal, 2026-12-14"
+      },
+      {
+        "uuid": "671152b7-bf7f-500e-94d1-fe310f952c08",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "152.42.137.44",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2025-11-16 to 2026-06-09); DigitalOcean, LLC; VirusTotal, 2026-12-14"
+      },
+      {
+        "uuid": "2edb1693-6e9c-5bee-8e73-ed884fb99688",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "167.71.7.125",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_2026 (2025-11-22 to 2026-10-02); DigitalOcean, LLC; VirusTotal, 2026-12-14"
+      },
+      {
+        "uuid": "7cc0baa9-d590-527e-9fd9-536a5a01fac9",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "159.223.213.115",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_2026 (2026-09-17 to 2026-10-02); DigitalOcean, LLC; VirusTotal, 2026-12-14"
+      },
+      {
+        "uuid": "f57b1bcb-9708-5cee-a143-2e8fc0ecb799",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.122.52.61",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha c2_historical (2025-07-28 to 2025-08-24); DigitalOcean, LLC; VirusTotal, 2026-12-14"
+      },
+      {
+        "uuid": "8481f21f-7114-5773-9c72-4ca2c2f3ddcf",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.5.242",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo c2_historical (2023-10-10); Public Telecommunication Corporation (YemenNet); Mijlad Al-Subaie, 2026-06-26"
+      },
+      {
+        "uuid": "4cd79605-aa37-518d-99d4-11ac55e56b4b",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.9.243",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo c2_historical (undated); Public Telecommunication Corporation (YemenNet); Mijlad Al-Subaie, 2026-06-26"
+      },
+      {
+        "uuid": "669c756a-a83a-5b37-a158-d6a9271faae5",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.5.212",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo c2_historical (2023-03-10); Public Telecommunication Corporation (YemenNet); mnemonic passive DNS, 2026-12-12"
+      },
+      {
+        "uuid": "b6e63dc6-9ee5-52f6-86b8-3e8cccceb4a2",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.14.112",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo c2_historical (2023-04-12); Public Telecommunication Corporation (YemenNet); mnemonic passive DNS, 2026-12-12"
+      },
+      {
+        "uuid": "7a024892-9052-58b7-b583-2a749f1646b7",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.11.60",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo c2_historical (2023-05-09); Public Telecommunication Corporation (YemenNet); mnemonic passive DNS, 2026-12-12"
+      },
+      {
+        "uuid": "4e11f4f3-8d4e-56fa-8ef6-d3182c30da78",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.0.29",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo c2_historical (2023-06-01); Public Telecommunication Corporation (YemenNet); mnemonic passive DNS, 2026-12-12"
+      },
+      {
+        "uuid": "d5cb79d8-19c9-5d13-9106-e8ea0752110f",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.10.76",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo c2_historical (2023-06-27); Public Telecommunication Corporation (YemenNet); mnemonic passive DNS, 2026-12-12"
+      },
+      {
+        "uuid": "fe4ffaa9-2a8c-5d91-a4e7-76f69d9303c0",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "134.35.13.224",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo c2_historical (2023-10-22); Public Telecommunication Corporation (YemenNet); mnemonic passive DNS, 2026-12-12"
+      },
+      {
+        "uuid": "971ba1b3-b954-5b41-90f0-e4a64ff2d7ff",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "78.137.67.222",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo C2 current (2026-12-11); Public Telecommunication Corporation (YemenNet); This repository (2026-12-11 observation)"
+      },
+      {
+        "uuid": "62056010-a51f-5165-92dd-65b1cff7792f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "ad990791d595c149f6770d08be6411b88f9dab2ed56bf61fd274bea2327f17c3",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "8d809e5d-b596-5eff-aa13-80b163d55274",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "fb6b8cdca2b35c5c0174e1e44b562f73194d9e0e79181fe4e312503b2ce801ec",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "44e39a6b-4c31-5d49-a786-ccd1492900a1",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "b0653d049b3e0cadf4a198e3063b0025dd1fdaee70ac3a03b34c248a7dd89890",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "e90f20b1-87dc-5479-be56-eb148778f763",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "1f1cdd9acd9e581f538bdefc1ec5f0aebcc57cfccf5a4a9389f35c8741242e32",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "b046569f-10da-5391-8a3b-74d95550b2d5",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "92420eb9356e103864ba5edcffe98d6a5ecfe13f7580035202dea1a32739b256",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "d9d907a1-ac11-505f-bb5d-0a184cf59d9a",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "8bcc816a517ecdb72e6f97c53c4e40da8d96ebae239eb7f760c29bd943d1b722",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "468028e0-7046-5f44-99a6-8ccf12da6ca4",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "b0c54756dd5c53d13be190952fe63c1b9e1989f8673ab549d19035207f01d901",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "aee0c51c-bd8e-5049-830d-8a4775f9aa9e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "8846b72ed2ecde60b805cfaf5d1f71e34742a18177ff3c4d8d5b9c3f250e153d",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "cca4e2ac-c8b9-52e2-a671-7bce40048ad3",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "2b7d2490bfc4eacd3e5870ae0de92fdb5c1f11a5e8fdc7c07773780c6db038d9",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "72b2801e-18cf-53f3-935a-c3dd88da4440",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "8d07dc0745e57aeb40905a7426fb6515930a1fc7898db0ee93fda55ba085461b",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "fcfb4409-addb-5251-adb4-34b97506f5f3",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "7e6ec9df5e2218b5ad4111059f799e1348c06f98cb0f0742f86aae1875c6fd13",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "325dfa23-8617-5dbc-b2b8-8e4080f44b85",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "eb8edfd04c0d1e0b03f4629519800c8b043110dbe94a70406c60d5a009f723fe",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "806961cd-8d97-5f81-9323-05056b022cb0",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "105d0533e48a7cdda29111f20818958f2d07e7ea0d7d323e59739703e61186c2",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "3bb2f3a0-f165-5e52-9826-90a8c9addf97",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "f3f3764ee6a0e5b933e95040092e0b348f672aaab273cf8eaaeabca28be5da36",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "19558c72-b6a2-5530-aaf1-96e449ab8dfe",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "7d21d3dce90408ca530c5e2364495d4f0932cdd23d812e4714e3665c06bfc560",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "b45d3989-2735-55f7-90b6-41a79b275c60",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "2c2393a061901e13b9fc038bb25ba666fbff25d304c6dec51bac10a46dbd1fe6",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "eb78f146-c6dd-5a39-8d02-ca14102a55fd",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "48e4533ff3e121fd5e3a514206d3bfdde621d800d319dc7d157041aba06b8399",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "ea6a7d46-e7ec-5e99-8374-eb8bed870a43",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "2028ede216c0cbf803d2d2e07415d0dd44c9d495ed9a3c63ec6645a770ad5443",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "88a5c0fe-041c-524e-b9b0-ddfaaf4e7293",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "fbd8551a74d6a7674dcea72fc8eea717c8cb932a22a715360554a91490bdfd6f",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "8046098d-f5ca-5fad-b86a-8e1d7f69eee7",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "41d76e2a672d2815f1dc1ca43f2a716dd4c3f51afad7da1718deadddd52ad5a1",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "9101e136-c51f-5e9f-9858-749743ba1671",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "7959471cc0e0e4d7799e2544cd5db455d6bc892e9c2cb680c8a09879a4177222",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "c9bc36fc-9bfc-5fe6-be8c-f884f4bfd628",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "bfc0226332978216a1a042c8422fb26073fca4d390c71502a5c505fab38ccb05",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "fdba462e-77b7-51b9-8fda-326f9930a540",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "8f0bd17f682bdeb169ea0e1012c86a749a6bb466de3bed2feb2ee0e9ead1bcf9",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "8cc86dba-58b9-55d9-9844-2e28156ddd37",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "44cb9a9fe1ec9eb0ad20b2bbd6c4081d5c72f4bcad038077cecb4a1d13de46a6",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha sample (Recorded Future)"
+      },
+      {
+        "uuid": "6e57d0ba-ac2b-51a6-addb-e26e4cca624e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "d34cd64dea64f1e29534f10c7fe3d504d5d7d825c441fd2fb3b81c2cb56c5971",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "9de33951-6afe-5d74-9565-4ca2180759cd",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "bb09cf4023bca6fe8e854626641df398a3ce484236c650d790af83b5990b5408",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "3314d3aa-9e50-548a-97bf-2165809cf087",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "3113eed5c125b4c753f6797e50db3320c907eb80c03a9028286ad1bc1c86fe32",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "59ddf1b4-965b-538b-9045-d7a49c7155bf",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "54b126aee7055a5160d118b7b9432cac2c75d91df3b7a9d47edb0068191ed8ed",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "17c8b0b9-091c-51f0-afa7-fc4ba0f9b168",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "1a049acb067200157a338398a71ffe1982dd4bfac22973e57dfca73e4d4123e7",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "213f09bc-cf5d-5fab-92c8-2877826ef003",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "7cee417674994a0c1c387d2b3b4af334304a8993e55fc2f688132c1b6860ac6e",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "ac22a7f9-b65a-58a3-acd2-3d05508a9bcc",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "81538715609924902a292c7c514a2785b319c10153b3ac9aad4961c236e3f3f8",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "4ddeab93-4cd6-5a6c-9571-d6608e90573f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "e3745acfe7b016fe1782bca43c48e7a3a0f3b948d901ce600192e688aa13e9a5",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "c5d12002-4f1d-5b5b-a52e-829f424eba68",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "499e04f1ac1380a401f9b38de6cd4a137682fd1ce3557f59ed04cbdf5610b86c",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "02b5f523-4cbc-59d8-b76e-4e65c79e1b27",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "1620663c128aa210cea5a8e4f06ecdbedb7b4d4d15c7518771203485cf201808",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "beea5de2-78f7-5421-a470-4e20b92b1f58",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "7537132ec47e75ab54c0acb327ae2c4a26dc4ef9c2f62fff2e4d610e998a6abd",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "d01a06c4-4b40-541a-9b73-def0d9d5fe91",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "0fbbf5bca438574f5592ac1f548d5d460ddccb4ad6225087a770b47fb717c427",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "10ae67d2-9d71-5523-88a7-dceb2e6ba9c3",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "7896090321f7e45882362aaf99b074f74d571ad8147c9f67de453bf2fde4ee60",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "f2940b1f-6562-58ed-81ab-7fbddcd0a850",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "7ab1ddc92532d11b6d292e013f88e862dbf24f182c3cdbe836528e3a559096cc",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "2496c4c7-bfe6-5be5-94e9-68e9b1e065ca",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "a78251a90a67c766e187fb8978bbd58e981fd635e46935a23ad9ecd86695763a",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "f8bf8047-c89d-5cc3-ad8d-d5b09bc2ac2f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "5daac5f8928f6b51a3a6c7dbc18da3d45ca7ae01462d6b405cc2d8aba9ff3a31",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "51546167-f38e-51b9-8de8-356c728ff3c3",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "d6389c46229e036547cec2f05e122b88f08ac1fb61703ee4e7c59544a72ef605",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "c4ddbb17-8d2c-5ee5-a45a-5009b518298e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "f87ef459de739b61a3385f3f5d406d830a77b62aae63db147c0a0fb95b8700cd",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "0d6bb88c-7328-540a-af93-923eb6c9318b",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "ccb0c0019be923da82131df1e78897a5cd0d6b88e6d3953f46a70c9d43282af4",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "70ee79d3-d38d-58f6-a92f-63cee90130f7",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "09ef4ce410a10a5e412c05c9885a1d59192a318e42cb36a2ea6081c26de3126e",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "ee129f8a-124f-50e6-bede-89ef8712bd7f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "893e083bc3cf54b64fa25d2b25443315c832f0e51de788ad79ad8f5f356540d9",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo sample (Lookout)"
+      },
+      {
+        "uuid": "f79fe0fc-4046-5e4d-8ee9-b762933d6366",
+        "type": "x509-fingerprint-sha1",
+        "category": "Network activity",
+        "value": "51a35108b7a2c8d4a199d5c872927ee13d66b4a8",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo C2 self-signed certificate (Lookout)"
+      },
+      {
+        "uuid": "e0c7f810-341f-5fc7-b9a2-c6eba83f6dc3",
+        "type": "uri",
+        "category": "Network activity",
+        "value": "/updateApp?dexfile=classes.dex",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo DEX update path (Lookout), deprecated April 2023"
+      },
+      {
+        "uuid": "01132c18-f742-5021-8333-19eed5e51842",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "unjobs.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "c7287663-038b-5f53-b7b4-f5ce5d67f13e",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "unicef.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "88dd6ba4-a6a7-5334-8c9b-3b7506c36ac6",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "KSA-YEMEN.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "e8cac27c-03aa-5f9a-9574-658569670516",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "NRC ES.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "26a4f573-7d84-58ec-9115-d1c4363950a5",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "KSR HM.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "06cf1352-4e37-5262-9711-7e1a49f0bf65",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "WhatsApp.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "c2d0160e-2aaa-58c8-9ad1-17d4aa2cccc7",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "gi.exe",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "102e3b28-1b9c-5126-8f9e-f571a3d95cc3",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "yon.exe",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "a8988532-9829-5d51-989b-28742f5cbdb8",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "stupdate.exe",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "358358e6-af29-5247-aa40-daa95115e7f3",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "New Client.exe",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "71d078a4-f8f6-5d99-8090-8f9c5b2d1380",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "نقاط الاستلام.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "2959fa4a-a386-5c73-8a1d-ed2cbf3502a1",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "خطة تنمية واعمار اليمن.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "b5a724f2-84e2-5308-a61f-6f51236e6748",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "مساعدات مالية الهلال الأحمر الاماراتي.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "f8968703-5d32-5c57-be74-d4c2545aa7a8",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "تطبيق استلام ارقام الحوالات الماليه.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "5813c582-ab5b-5841-ac7a-2d677832b6f5",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "الخطة العامة المقترحة للدعم اليمن.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "96dd7eb2-8d46-5753-9cf0-404243af42e0",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "تواصل العمليات المشتركة.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "ccd7d3e5-1e2f-58b4-aa63-983871dc10e5",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "اسماء المستفيدين من الحوالات النقدية لشهر فبراير.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "0333c8f3-54df-552f-8607-1eea2b146187",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "صندوق التنميه والاستثمار.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "ff8ab89d-bc7a-5609-9b62-b19568da4a3e",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "استعلام واحصائيات المساعدات النقدية المقدة للنازحين.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "8c34c559-98be-580d-88a4-5000ccf2643a",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "برنامج الدعم للجمهوريه اليمنيه لشهر ابريل 2022.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "d2880a0d-0c13-5c63-adc6-e43ec7709fe6",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "NRC Business .apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "e7aa349d-b6a0-5aaa-9087-bd9a9e41ef0f",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "المساعدات النقديه.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lure file name (Recorded Future)"
+      },
+      {
+        "uuid": "73c61c60-2305-58f9-a0bd-5a4688db5772",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "cqjtzqjtsrtjcqbv.dynns.com",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2, high confidence (VirusTotal 2026-12-14): C2 of the KSrelief 'Inquiry' sample cc0dc4ea in its sandbox run on 2026-02-22: 167.71.7.125, TCP 11776; check 2026-12-14: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "b996a99e-a57a-57b8-94f0-37f9f0ae4382",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "tjqbsrtjcqjtzqjt.access.ly",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2, medium confidence (VirusTotal 2026-12-14): 167.71.7.125 on 2026-05-10; the same 'qjt' letter pattern as the sample's C2 hostname; check 2026-12-14: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "c2fca450-fb2d-51f5-8b6c-8ef4830d481e",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ucucw.dynns.com",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2, medium confidence (VirusTotal 2026-12-14): 167.71.7.125 on 2026-05-10, in the same minute as ytreview.sytes.net; check 2026-12-14: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "cf492d66-1b47-5c10-b050-fca9d9746c20",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ytreview.sytes.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2, medium confidence (VirusTotal 2026-12-14): 167.71.7.125 on 2026-05-10, in the same minute as ucucw.dynns.com; check 2026-12-14: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "9fb3b493-caec-5d84-bcfe-ecc415026ec2",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "sfagjrshxbvw.dynns.com",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2, medium confidence (VirusTotal 2026-12-14): 167.71.7.125 on 2026-05-10; check 2026-12-14: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "17e41d9d-6ba6-5c5b-b148-86519d06b205",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ijbugvrdxesz.dynns.com",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2, medium confidence (VirusTotal 2026-12-14): 167.71.7.125 on 2026-05-18; check 2026-12-14: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "4a7bc71f-1ee3-5d09-a2f1-12b78ef669fc",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ucucw.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2, medium confidence (VirusTotal 2026-12-14): 167.71.7.125 on 2026-05-19; the same label as ucucw.dynns.com in another No-IP zone; check 2026-12-14: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "334858c7-eb31-558a-9a4c-f8dcd7f366cc",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "wineversion.pointto.us",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2, medium confidence (VirusTotal 2026-12-14): IPjetable VPN exit 141.255.145.49 on 2023-11-06 (the VPN OilAlpha used that month), OilAlpha server 142.93.238.243 on 2024-04-24, 167.71.7.125 on 2026-08-18; check 2026-12-14: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "204406d6-2691-5723-82ce-2939351d756a",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "dssdf2344332ddsdsfd.ddns.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2, medium confidence (VirusTotal 2026-12-14): YemenNet 134.35.8.241 on 2022-06-13 and 134.35.13.48 on 2023-03-14, like the 2022-2023 OilAlpha hostnames; 159.223.213.115 on 2026-09-22 next to 30 published hostnames; check 2026-12-14: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "9bf25b4d-2b11-5cc5-b698-b17d2a7a97d4",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ho1ho2.noip.us",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2, medium confidence (VirusTotal 2026-12-14): 152.42.137.44 on 2026-04-19; the label follows the published ho1hm2 and ho2hm1; check 2026-12-14: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "05a0f804-4542-58c7-bc2a-208424f87066",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "qjtuqjtqjtzqjtb.access.ly",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2, medium confidence (VirusTotal 2026-12-14): 152.42.137.44 on 2026-04-19, in the same minute as ho1ho2.noip.us; 'qjt' letter pattern; check 2026-12-14: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "e956a585-4dcb-5038-84b0-f451f623cad6",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "qjtuqjtqjtzqjtb.dynns.com",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2, medium confidence (VirusTotal 2026-12-14): 152.42.137.44 on 2026-06-09; the same label in a second No-IP zone; check 2026-12-14: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "04ce27ed-cc9f-5c79-8174-95ceb0865336",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "fytgrsfwa.mlbfan.org",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2, medium confidence (VirusTotal 2026-12-14): 152.42.137.44 on 2026-06-09, within two minutes of qjtuqjtqjtzqjtb.dynns.com; check 2026-12-14: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "d485e879-f899-5a38-a4b5-c8c0c4d6a7b9",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "fytsrsfws.nhlfan.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha C2, medium confidence (VirusTotal 2026-12-14): 152.42.137.44 on 2026-06-09, within two minutes of qjtuqjtqjtzqjtb.dynns.com; check 2026-12-14: NULL_ROUTED -> 0.0.0.0"
+      },
+      {
+        "uuid": "f77ccde0-4c92-56e1-a868-19b7c8b6fff7",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "flightradar24dgsg.gotdns.ch",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha lead, low confidence (VirusTotal 2026-12-14): 167.71.7.125 on 2026-11-16, six weeks after the OilAlpha hostnames were null-routed; a different naming style; no record on 2026-12-14; check 2026-12-14: NO_RECORD"
+      },
+      {
+        "uuid": "d09cdb6f-563c-5bb0-89fb-1589ce0fa1f0",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "cc0dc4ea42f9df145327750978b8774df7818aa15e6b6a875ef7eea8397f8c03",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha build com.eevx.smhhcsmu.api 2.2.1.9api, first seen 2026-02-22 21:39 UTC (VirusTotal)"
+      },
+      {
+        "uuid": "e85ed75a-70fc-58ed-9cc0-87f2632e2a3d",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "511f6b254216e5593935d08c6472cd673bba624da1fb747fb53e696bf3d173c3",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha build com.qmlvmrc.irsvrxg.xora.acrepolo 2.9.4.4xoraacrepolo, first seen 2026-02-20 00:23 UTC (VirusTotal)"
+      },
+      {
+        "uuid": "6bc5faa9-097e-52cc-ac90-dad4a99913d3",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "93e0e3fae8b2eddc70b6e871ce5d1adf2d014263b91a87e183067f4bc1307c05",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha build www.preston.net 4.3.70.34, first seen 2024-11-02 21:24 UTC (VirusTotal)"
+      },
+      {
+        "uuid": "19139664-c437-5f4d-be08-a2e5dd3352d5",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "8503065cacae330fe595281ed6f668c9c688e4ad69fdf8beb75435f3d64ae037",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha build com.cscclz.fnbqcdwn 8.2.2.5, first seen 2025-05-24 00:44 UTC (VirusTotal)"
+      },
+      {
+        "uuid": "6ea8d670-758b-51e3-a08f-25ccf5fcd991",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "b73e1c8e7ab105588a2b7675e77d11dc5026e5f14d4f729ed553dfc20d46cab0",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha build risk.hospitality.explained 92.77.57.1, first seen 2025-06-01 19:32 UTC (VirusTotal)"
+      },
+      {
+        "uuid": "7bd15619-013f-536e-a968-5db68edb8adc",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "e7e4a01220a172b52c96c14e8eff63ad4f63ff44eb06b24ec54ed25ed541694d",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha build com.sxf.ehktmryb 3.5.7.2, first seen 2025-06-03 07:10 UTC (VirusTotal)"
+      },
+      {
+        "uuid": "29bc274c-7ffb-5ea6-ac4e-d83b2e997500",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "1c209d1c3ffcecc63b3188d3669b4499f68ce3863b2e4c403a3f2095e74937e7",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "DOS batch file (XClient.bat; sysatem64x.bat) that looked up wineversion.pointto.us; low confidence"
+      },
+      {
+        "uuid": "9da520c6-98e5-52c7-ac8b-3305ab177434",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "3cd51d15a92a05171b2bd0a728fa51bd798f8831469b24f628c37abfd4732bf5",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "Win32 EXE (.NET) (63788bc99f54c00.exe) that looked up wineversion.pointto.us; low confidence"
+      },
+      {
+        "uuid": "16760379-9d22-5ebd-a51c-254938c517e7",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "5c21ffcc1b77435be29f420529e33a2d6c26db7b9150fc39b5c7a66975d3cd5c",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "DOS batch file (Output.bat) that looked up wineversion.pointto.us; low confidence"
+      },
+      {
+        "uuid": "13098a00-506a-5fb7-8d54-cd7a2f213934",
+        "type": "x509-fingerprint-sha1",
+        "category": "Payload delivery",
+        "value": "785400f303f010c85366e851b0db0b88151c12b5",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "APK signing certificate of OilAlpha builds; prevalence not checked"
+      },
+      {
+        "uuid": "490a52a3-bbd7-5776-9147-3fd00603a068",
+        "type": "x509-fingerprint-sha1",
+        "category": "Payload delivery",
+        "value": "50865a01b336c401adf27867de2e57efe2c92c63",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "APK signing certificate of OilAlpha builds; prevalence not checked"
+      },
+      {
+        "uuid": "a08b749e-5c34-5efa-acbd-ebb2472b3ef4",
+        "type": "x509-fingerprint-sha1",
+        "category": "Payload delivery",
+        "value": "61ed377e85d386a8dfee6b864bd85b0bfaa5af81",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "APK signing certificate of OilAlpha builds; prevalence not checked"
+      },
+      {
+        "uuid": "45b228ae-caa0-5993-b7a2-1a179d01eed9",
+        "type": "x509-fingerprint-sha1",
+        "category": "Payload delivery",
+        "value": "02e46c4d9d4ae4b08f3614c629639eb62e1257d1",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "APK signing certificate of OilAlpha builds; prevalence not checked"
+      },
+      {
+        "uuid": "55307b13-9eb4-558f-9300-0899b100e216",
+        "type": "mobile-application-id",
+        "category": "Payload delivery",
+        "value": "com.eevx.smhhcsmu.api",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "Package name of OilAlpha sample cc0dc4ea"
+      },
+      {
+        "uuid": "b9328645-e3b1-5f68-9012-22365836e2a0",
+        "type": "mobile-application-id",
+        "category": "Payload delivery",
+        "value": "com.qmlvmrc.irsvrxg.xora.acrepolo",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "Package name of OilAlpha sample 511f6b25"
+      },
+      {
+        "uuid": "cb350b6c-6b5f-54a5-8c38-817a5c9359f8",
+        "type": "mobile-application-id",
+        "category": "Payload delivery",
+        "value": "www.preston.net",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "Package name of OilAlpha sample 93e0e3fa"
+      },
+      {
+        "uuid": "d81e9ce6-df9f-5a29-87bc-8a0e90802469",
+        "type": "mobile-application-id",
+        "category": "Payload delivery",
+        "value": "com.cscclz.fnbqcdwn",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "Package name of OilAlpha sample 8503065c"
+      },
+      {
+        "uuid": "19b0bbdf-183a-5373-9535-9b2a3541aeab",
+        "type": "mobile-application-id",
+        "category": "Payload delivery",
+        "value": "risk.hospitality.explained",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "Package name of OilAlpha sample b73e1c8e"
+      },
+      {
+        "uuid": "90a44902-04ca-5740-b728-3cbf10a75bf2",
+        "type": "mobile-application-id",
+        "category": "Payload delivery",
+        "value": "com.sxf.ehktmryb",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "Package name of OilAlpha sample e7e4a012"
+      },
+      {
+        "uuid": "10de4c41-a4dd-5934-911a-390c783c1da1",
+        "type": "mobile-application-id",
+        "category": "Payload delivery",
+        "value": "com.inpowerhelp.co",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "Package name of OilAlpha sample bfc02263"
+      },
+      {
+        "uuid": "8889512c-42bb-53e0-b1e8-18662c54f046",
+        "type": "mobile-application-id",
+        "category": "Payload delivery",
+        "value": "com.quitimias.du",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "Package name of OilAlpha sample 44cb9a9f"
+      },
+      {
+        "uuid": "afaab544-8399-527c-9c1f-9a56e7012a3c",
+        "type": "mobile-application-id",
+        "category": "Payload delivery",
+        "value": "com.orgnimilicareat.ilo",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "Package name of OilAlpha sample 8f0bd17f"
+      },
+      {
+        "uuid": "966be83b-0df8-5329-8da3-9f819191f76c",
+        "type": "ip-dst|port",
+        "category": "Network activity",
+        "value": "167.71.7.125|11776",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "TCP C2 in the sandbox run of cc0dc4ea (2026-02-22)"
+      },
+      {
+        "uuid": "b718a5a8-9e35-5424-b9c3-3b07494b76d5",
+        "type": "ip-dst|port",
+        "category": "Network activity",
+        "value": "167.71.7.125|44455",
+        "to_ids": true,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "TCP C2 in the sandbox run of 511f6b25 (2026-02-20)"
+      },
+      {
+        "uuid": "1e26dba2-49fc-5e19-aa91-2b33a3bdef7e",
+        "type": "ip-dst|port",
+        "category": "Network activity",
+        "value": "142.93.238.243|11775",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "TCP C2 in the sandbox run of 93e0e3fa (2024-11-02)"
+      },
+      {
+        "uuid": "18a2d3e6-5daf-5181-b392-bf8cb1ad1d71",
+        "type": "ip-dst|port",
+        "category": "Network activity",
+        "value": "142.93.238.243|44433",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "TCP C2 in the sandbox runs of 8503065c (2025-05-24), e7e4a012 (2025-06-03)"
+      },
+      {
+        "uuid": "a1df3d05-8232-5402-afbb-a3d6172a950b",
+        "type": "ip-dst|port",
+        "category": "Network activity",
+        "value": "161.35.64.174|44415",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "TCP C2 in the sandbox run of b73e1c8e (2025-06-01)"
+      },
+      {
+        "uuid": "f3432d42-85ac-58eb-8c5e-4a92a4485102",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "الاستعلام_KSR_.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha file name, 2026 (Yemen Window (نافذة اليمن), 2026-05-10)"
+      },
+      {
+        "uuid": "ed1e2437-d201-50dc-99dc-c3100b903d0e",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "الاستعلام KSR.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha file name, 2026 (VirusTotal, 2026-12-14)"
+      },
+      {
+        "uuid": "561b271b-8d9e-5bb7-9e38-c945c43298ad",
+        "type": "filename",
+        "category": "Payload delivery",
+        "value": "childapp.apk",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha file name, 2025 (VirusTotal, 2026-12-14)"
+      },
+      {
+        "uuid": "1e7e9bfa-14ea-50e2-9515-c945f4c55a7d",
+        "type": "link",
+        "category": "External analysis",
+        "value": "https://www.recordedfuture.com/research/oilalpha-likely-pro-houthi-group-targeting-arabian-peninsula",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha: A Likely Pro-Houthi Group Targeting Entities Across the Arabian Peninsula (CTA-2023-0516)"
+      },
+      {
+        "uuid": "ca979bb8-6eac-52ce-b74d-7f0c7d1a4048",
+        "type": "link",
+        "category": "External analysis",
+        "value": "https://www.recordedfuture.com/research/oilalpha-spyware-used-to-target-humanitarian-aid-groups",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "OilAlpha Malicious Applications Target Humanitarian Aid Groups Operating in Yemen (CTA-2024-0709)"
+      },
+      {
+        "uuid": "9184c9e7-85f4-5443-aa7f-cfad699ee3eb",
+        "type": "link",
+        "category": "External analysis",
+        "value": "https://www.lookout.com/threat-intelligence/guardzoo-houthi-android-surveillanceware",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "Lookout Discovers Houthi Surveillanceware Targeting Middle Eastern Militaries (GuardZoo)"
+      },
+      {
+        "uuid": "16500bfa-0c38-56ba-aede-bf18abc7d343",
+        "type": "link",
+        "category": "External analysis",
+        "value": "https://www.einpresswire.com/article/946063591/falconfeeds-io-confirms-pro-houthi-espionage-group-oilalpha-is-active-in-2026",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "FalconFeeds.io Confirms Pro-Houthi Espionage Group OilAlpha Is Active in 2026 (press release)"
+      },
+      {
+        "uuid": "bdf32d2a-59c7-5dc2-8718-2219c10d02ec",
+        "type": "link",
+        "category": "External analysis",
+        "value": "https://github.com/screem500/guardzoo-early-evidence",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "GuardZoo Early Evidence (field evidence, January 2022)"
+      },
+      {
+        "uuid": "a982e5c7-4444-54fc-b7f2-14f18636fc8c",
+        "type": "link",
+        "category": "External analysis",
+        "value": "https://api.mnemonic.no/pdns/v3/",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "mnemonic passive DNS, public API v3 (queried 12 December 2026)"
+      },
+      {
+        "uuid": "a1cc5fc5-58b2-58f8-a38a-c43d8007224d",
+        "type": "link",
+        "category": "External analysis",
+        "value": "https://www.yemen-window.com/news/219668",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "الباحث يكشف عن تطبيق خبيث ينتحل صفة الملك سلمان ويستهدف اليمنيين.. تجسس واختراق كامل"
+      },
+      {
+        "uuid": "600e1b7b-47c8-5148-a3a4-eb2de6827830",
+        "type": "link",
+        "category": "External analysis",
+        "value": "https://adennews.net/174761",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "تطبيق خبيث ينتحل صفة مركز الملك سلمان لاختراق هواتف اليمنيين.. إليك ما يحدث"
+      },
+      {
+        "uuid": "2c39bc50-42f5-57fa-a0ec-41e2830b0021",
+        "type": "link",
+        "category": "External analysis",
+        "value": "https://github.com/screem500/oilalpha-guardzoo-tracking",
+        "to_ids": false,
+        "distribution": "5",
+        "timestamp": "1797315378",
+        "comment": "This dataset"
+      }
+    ]
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "name": "OilAlpha and GuardZoo (2022-2026)",
+  "versions": {
+    "layer": "4.5",
+    "navigator": "5.1.0"
+  },
+  "domain": "mobile-attack",
+  "description": "Techniques reported for OilAlpha (Recorded Future 2023, 2024; FalconFeeds 2026; VirusTotal and public warnings 2026) and GuardZoo (Lookout 2024). https://github.com/screem500/oilalpha-guardzoo-tracking",
+  "filters": {
+    "platforms": [
+      "Android"
+    ]
+  },
+  "sorting": 0,
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true,
+    "aggregateFunction": "average"
+  },
+  "hideDisabled": false,
+  "techniques": [
+    {
+      "techniqueID": "T1660",
+      "color": "#a98bd4",
+      "comment": "WhatsApp lures impersonating aid organisations (OilAlpha) and military or utility apps (GuardZoo). Sources: Recorded Future Insikt Group, 2023-05-16; Recorded Future Insikt Group, 2024-07-09; FalconFeeds.io, 2026-09-29; Lookout Threat Lab, 2024-07-09. Legacy ID in source: T1566 (enterprise, RF 2023).",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "both"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1655.001",
+      "color": "#a98bd4",
+      "comment": "Apps named after UNICEF, NRC, KSrelief and others; GuardZoo military-themed apps and a trojanized AlpineQuest. Sources: Recorded Future Insikt Group, 2023-05-16; Recorded Future Insikt Group, 2024-07-09; Lookout Threat Lab, 2024-07-09; Mijlad Al-Subaie, 2026-06-26.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "both"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1624.001",
+      "color": "#f2a65a",
+      "comment": "Listed by Recorded Future. Sources: Recorded Future Insikt Group, 2023-05-16. Legacy ID in source: T1402.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1636.004",
+      "color": "#f2a65a",
+      "comment": "SMS collection and exfiltration. Sources: Recorded Future Insikt Group, 2023-05-16; FalconFeeds.io, 2026-09-29. Legacy ID in source: T1412.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1636.002",
+      "color": "#f2a65a",
+      "comment": "Call log access. Sources: Recorded Future Insikt Group, 2023-05-16. Legacy ID in source: T1433.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1430",
+      "color": "#a98bd4",
+      "comment": "GPS tracking, background location permission in the 2026 builds (OilAlpha); device location upload (GuardZoo). Sources: Recorded Future Insikt Group, 2023-05-16; FalconFeeds.io, 2026-09-29; VirusTotal, 2026-12-14; Lookout Threat Lab, 2024-07-09.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "both"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1420",
+      "color": "#a98bd4",
+      "comment": "File discovery (OilAlpha); metadata of all files on the device (GuardZoo). Sources: Recorded Future Insikt Group, 2023-05-16; Lookout Threat Lab, 2024-07-09.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "both"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1421",
+      "color": "#f2a65a",
+      "comment": "Listed by Recorded Future. Sources: Recorded Future Insikt Group, 2023-05-16.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1422",
+      "color": "#a98bd4",
+      "comment": "Network configuration (OilAlpha); carrier and Wi-Fi configuration (GuardZoo). Sources: Recorded Future Insikt Group, 2023-05-16; Lookout Threat Lab, 2024-07-09.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "both"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1426",
+      "color": "#6fa8dc",
+      "comment": "Device model. Sources: Lookout Threat Lab, 2024-07-09.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "GuardZoo"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1429",
+      "color": "#f2a65a",
+      "comment": "Microphone access; RECORD_AUDIO in the 2026 builds; audio recording in the May 2026 warnings. Sources: Recorded Future Insikt Group, 2023-05-16; FalconFeeds.io, 2026-09-29; VirusTotal, 2026-12-14; Yemen Window (نافذة اليمن), 2026-05-10.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1512",
+      "color": "#f2a65a",
+      "comment": "Camera access. Sources: FalconFeeds.io, 2026-09-29.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1616",
+      "color": "#f2a65a",
+      "comment": "Call interception. Sources: FalconFeeds.io, 2026-09-29.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1533",
+      "color": "#6fa8dc",
+      "comment": "Photos, documents and KMZ, WPT, RTE, TRK mapping files. Sources: Lookout Threat Lab, 2024-07-09.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "GuardZoo"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1407",
+      "color": "#a98bd4",
+      "comment": "Staged code loading in 2026 builds (OilAlpha); DEX download from C2 (GuardZoo, deprecated April 2023). Sources: FalconFeeds.io, 2026-09-29; Lookout Threat Lab, 2024-07-09.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "both"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1633",
+      "color": "#f2a65a",
+      "comment": "Anti-analysis checks in 2026 builds; separate emulator and real-device activities in the 12.48 MB build. Sources: FalconFeeds.io, 2026-09-29; VirusTotal, 2026-12-14.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1637",
+      "color": "#f2a65a",
+      "comment": "Reported for the 2026 activity in public summaries of the FalconFeeds report. Sources: FalconFeeds.io, 2026-09-29.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1437.001",
+      "color": "#6fa8dc",
+      "comment": "HTTPS to an ASP.NET C2 with a self-signed certificate. Sources: Lookout Threat Lab, 2024-07-09.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "GuardZoo"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1521",
+      "color": "#f2a65a",
+      "comment": "Listed by Recorded Future. Sources: Recorded Future Insikt Group, 2023-05-16. Legacy ID in source: T1573 (enterprise).",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1544",
+      "color": "#f2a65a",
+      "comment": "Listed by Recorded Future. Sources: Recorded Future Insikt Group, 2023-05-16. Legacy ID in source: T1105 (enterprise).",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1646",
+      "color": "#6fa8dc",
+      "comment": "Collected files uploaded to the C2. Sources: Lookout Threat Lab, 2024-07-09.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "GuardZoo"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1628.001",
+      "color": "#f2a65a",
+      "comment": "Launcher activity declared with category INFO, so no icon appears (2026 builds); the May 2026 warnings say the icon disappears. Sources: VirusTotal, 2026-12-14; Yemen Window (نافذة اليمن), 2026-05-10.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1453",
+      "color": "#f2a65a",
+      "comment": "Accessibility service declared in the KSrelief 'Inquiry' build. Sources: VirusTotal, 2026-12-14.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1418",
+      "color": "#f2a65a",
+      "comment": "QUERY_ALL_PACKAGES in the 2026 build; the May 2026 warnings report the app list being sent. Sources: VirusTotal, 2026-12-14; Aden News (عدن نيوز), 2026-05-10.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1406",
+      "color": "#f2a65a",
+      "comment": "Obfuscated, reflection-loaded code in every new build (VirusTotal tags). Sources: VirusTotal, 2026-12-14.",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "cluster",
+          "value": "OilAlpha"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1437",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1624",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1628",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1636",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1655",
+      "enabled": true,
+      "showSubtechniques": true
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#ffffff"
+    ],
+    "minValue": 0,
+    "maxValue": 1
+  },
+  "legendItems": [
+    {
+      "label": "OilAlpha",
+      "color": "#f2a65a"
+    },
+    {
+      "label": "GuardZoo",
+      "color": "#6fa8dc"
+    },
+    {
+      "label": "Both clusters",
+      "color": "#a98bd4"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "author",
+      "value": "Mijlad Al-Subaie (@Al7lhh223)"
+    },
+    {
+      "name": "date",
+      "value": "2026-12-11"
+    },
+    {
+      "name": "tlp",
+      "value": "CLEAR"
+    }
+  ],
+  "showTacticRowBackground": false,
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false
+}

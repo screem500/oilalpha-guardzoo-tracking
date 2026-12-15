@@ -1,0 +1,24 @@
+title: GuardZoo DEX Update Request
+id: 4e7bd1e4-d937-5f8b-9c56-940326c63d48
+status: experimental
+description: 'Detects the HTTP request GuardZoo used to download additional DEX code from its command-and-control server, visible on TLS-inspecting proxies. Lookout reports the feature was deprecated in April 2023 but the code remains in the base app.'
+references:
+    - https://www.lookout.com/threat-intelligence/guardzoo-houthi-android-surveillanceware
+    - https://github.com/screem500/guardzoo-early-evidence
+    - https://github.com/screem500/oilalpha-guardzoo-tracking
+author: Mijlad Al-Subaie (@Al7lhh223)
+date: 2026-12-11
+tags:
+    - attack.command-and-control
+    - attack.t1568
+    - detection.emerging-threats
+logsource:
+    category: proxy
+detection:
+    selection:
+        c-uri|contains:
+            - '/updateApp?dexfile=classes.dex'
+    condition: selection
+falsepositives:
+    - Unlikely
+level: high

@@ -1,0 +1,5 @@
+netblock,holder,org_handle,netname,descr,valid_from,valid_to,ripe_version,registration_now
+141.255.144.0/24,IPjetable,ORG-IPJ1-RIPE,BGTN-BLOCK4,Dynamic IP Pool,2015-04-17,2025-05-19,3,"FR-ILS-20250519-DIA, IELO-LIAZO (since 2025-05-19)"
+141.255.145.0/24,IPjetable,ORG-IPJ1-RIPE,BGTN-BLOCK4,Dynamic IP Pool,2015-04-17,2025-05-19,3,"FR-ILS-20250519-1-DIA, IELO-LIAZO (since 2025-05-19)"
+91.109.176.0/24,IPjetable,ORG-IPJ1-RIPE,BGTN-BLOCK7,Dynamic IP Pool,,current,current,unchanged
+91.109.186.0/24,IPjetable,ORG-IPJ1-RIPE,BGTN-BLOCK7,Dynamic IP Pool,,current,current,unchanged
